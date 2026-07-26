@@ -8,6 +8,7 @@ public class DemoTest
 	public void movieTest()
 	{
 		System.out.println("Avatar");
+		System.out.println("Toxic");
 	}
 
 }
